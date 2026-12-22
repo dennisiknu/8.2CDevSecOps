@@ -212,3 +212,11 @@ snyk wizard
 
 In this application, the default `snyk wizard` answers will fix all the issues.
 When the wizard is done, restart the application and run the exploits again to confirm they are fixed.
+
+## Jenkins DevSecOps Pipeline
+
+This project uses Jenkins to automate dependency installation,
+testing, coverage reporting and security scanning.
+
+Email notifications are sent after the testing and security
+scan stages.
